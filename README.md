@@ -1,4 +1,4 @@
-# jetstream-consumer-stand
+# nest-jetstream-stand
 
 A demo stand for working with NATS JetStream in NestJS. Implements two messaging patterns on top of JetStream: fire-and-forget (publish) and request-response (request).
 
